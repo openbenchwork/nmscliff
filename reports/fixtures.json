@@ -1,0 +1,3593 @@
+{
+  "iou_threshold": 0.5,
+  "rows": [
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          106.03,
+          100.0,
+          108.03,
+          102.0
+        ],
+        [
+          106.667,
+          100.0,
+          108.667,
+          102.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.637,
+      "family": "boundary",
+      "id": "boundary-w2-k0",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 2,
+      "xfrac": 0.03
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          106.11,
+          100.0,
+          108.11,
+          102.0
+        ],
+        [
+          106.777,
+          100.0,
+          108.777,
+          102.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.667,
+      "family": "boundary",
+      "id": "boundary-w2-k1",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 2,
+      "xfrac": 0.11
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          106.23,
+          100.0,
+          108.23,
+          102.0
+        ],
+        [
+          106.897,
+          100.0,
+          108.897,
+          102.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.667,
+      "family": "boundary",
+      "id": "boundary-w2-k2",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 2,
+      "xfrac": 0.23
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          106.37,
+          100.0,
+          108.37,
+          102.0
+        ],
+        [
+          107.052,
+          100.0,
+          109.052,
+          102.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.682,
+      "family": "boundary",
+      "id": "boundary-w2-k3",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 2,
+      "xfrac": 0.37
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          106.51,
+          100.0,
+          108.51,
+          102.0
+        ],
+        [
+          107.177,
+          100.0,
+          109.177,
+          102.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.667,
+      "family": "boundary",
+      "id": "boundary-w2-k4",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 2,
+      "xfrac": 0.51
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          106.71,
+          100.0,
+          108.71,
+          102.0
+        ],
+        [
+          107.362,
+          100.0,
+          109.362,
+          102.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.652,
+      "family": "boundary",
+      "id": "boundary-w2-k5",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 2,
+      "xfrac": 0.71
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          106.83,
+          100.0,
+          108.83,
+          102.0
+        ],
+        [
+          107.497,
+          100.0,
+          109.497,
+          102.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.667,
+      "family": "boundary",
+      "id": "boundary-w2-k6",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 2,
+      "xfrac": 0.83
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          106.97,
+          100.0,
+          108.97,
+          102.0
+        ],
+        [
+          107.667,
+          100.0,
+          109.667,
+          102.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.697,
+      "family": "boundary",
+      "id": "boundary-w2-k7",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 2,
+      "xfrac": 0.97
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          109.03,
+          100.0,
+          112.03,
+          103.0
+        ],
+        [
+          110.0,
+          100.0,
+          113.0,
+          103.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.97,
+      "family": "boundary",
+      "id": "boundary-w3-k0",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 3,
+      "xfrac": 0.03
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          109.11,
+          100.0,
+          112.11,
+          103.0
+        ],
+        [
+          110.11,
+          100.0,
+          113.11,
+          103.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.0,
+      "family": "boundary",
+      "id": "boundary-w3-k1",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 3,
+      "xfrac": 0.11
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          109.23,
+          100.0,
+          112.23,
+          103.0
+        ],
+        [
+          110.23,
+          100.0,
+          113.23,
+          103.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.0,
+      "family": "boundary",
+      "id": "boundary-w3-k2",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 3,
+      "xfrac": 0.23
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          109.37,
+          100.0,
+          112.37,
+          103.0
+        ],
+        [
+          110.385,
+          100.0,
+          113.385,
+          103.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.015,
+      "family": "boundary",
+      "id": "boundary-w3-k3",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 3,
+      "xfrac": 0.37
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          109.51,
+          100.0,
+          112.51,
+          103.0
+        ],
+        [
+          110.51,
+          100.0,
+          113.51,
+          103.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.0,
+      "family": "boundary",
+      "id": "boundary-w3-k4",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 3,
+      "xfrac": 0.51
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          109.71,
+          100.0,
+          112.71,
+          103.0
+        ],
+        [
+          110.695,
+          100.0,
+          113.695,
+          103.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.985,
+      "family": "boundary",
+      "id": "boundary-w3-k5",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 3,
+      "xfrac": 0.71
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          109.83,
+          100.0,
+          112.83,
+          103.0
+        ],
+        [
+          110.83,
+          100.0,
+          113.83,
+          103.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.0,
+      "family": "boundary",
+      "id": "boundary-w3-k6",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 3,
+      "xfrac": 0.83
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          109.97,
+          100.0,
+          112.97,
+          103.0
+        ],
+        [
+          111.0,
+          100.0,
+          114.0,
+          103.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.03,
+      "family": "boundary",
+      "id": "boundary-w3-k7",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 3,
+      "xfrac": 0.97
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          112.03,
+          100.0,
+          116.03,
+          104.0
+        ],
+        [
+          113.333,
+          100.0,
+          117.333,
+          104.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.303,
+      "family": "boundary",
+      "id": "boundary-w4-k0",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 4,
+      "xfrac": 0.03
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          112.11,
+          100.0,
+          116.11,
+          104.0
+        ],
+        [
+          113.443,
+          100.0,
+          117.443,
+          104.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.333,
+      "family": "boundary",
+      "id": "boundary-w4-k1",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 4,
+      "xfrac": 0.11
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          112.23,
+          100.0,
+          116.23,
+          104.0
+        ],
+        [
+          113.563,
+          100.0,
+          117.563,
+          104.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.333,
+      "family": "boundary",
+      "id": "boundary-w4-k2",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 4,
+      "xfrac": 0.23
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          112.37,
+          100.0,
+          116.37,
+          104.0
+        ],
+        [
+          113.718,
+          100.0,
+          117.718,
+          104.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.348,
+      "family": "boundary",
+      "id": "boundary-w4-k3",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 4,
+      "xfrac": 0.37
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          112.51,
+          100.0,
+          116.51,
+          104.0
+        ],
+        [
+          113.843,
+          100.0,
+          117.843,
+          104.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.333,
+      "family": "boundary",
+      "id": "boundary-w4-k4",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 4,
+      "xfrac": 0.51
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          112.71,
+          100.0,
+          116.71,
+          104.0
+        ],
+        [
+          114.028,
+          100.0,
+          118.028,
+          104.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.318,
+      "family": "boundary",
+      "id": "boundary-w4-k5",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 4,
+      "xfrac": 0.71
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          112.83,
+          100.0,
+          116.83,
+          104.0
+        ],
+        [
+          114.163,
+          100.0,
+          118.163,
+          104.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.333,
+      "family": "boundary",
+      "id": "boundary-w4-k6",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 4,
+      "xfrac": 0.83
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          112.97,
+          100.0,
+          116.97,
+          104.0
+        ],
+        [
+          114.333,
+          100.0,
+          118.333,
+          104.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.363,
+      "family": "boundary",
+      "id": "boundary-w4-k7",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 4,
+      "xfrac": 0.97
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          115.03,
+          100.0,
+          120.03,
+          105.0
+        ],
+        [
+          116.667,
+          100.0,
+          121.667,
+          105.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.637,
+      "family": "boundary",
+      "id": "boundary-w5-k0",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 5,
+      "xfrac": 0.03
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          115.11,
+          100.0,
+          120.11,
+          105.0
+        ],
+        [
+          116.777,
+          100.0,
+          121.777,
+          105.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.667,
+      "family": "boundary",
+      "id": "boundary-w5-k1",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 5,
+      "xfrac": 0.11
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          115.23,
+          100.0,
+          120.23,
+          105.0
+        ],
+        [
+          116.897,
+          100.0,
+          121.897,
+          105.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.667,
+      "family": "boundary",
+      "id": "boundary-w5-k2",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 5,
+      "xfrac": 0.23
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          115.37,
+          100.0,
+          120.37,
+          105.0
+        ],
+        [
+          117.052,
+          100.0,
+          122.052,
+          105.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.682,
+      "family": "boundary",
+      "id": "boundary-w5-k3",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 5,
+      "xfrac": 0.37
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          115.51,
+          100.0,
+          120.51,
+          105.0
+        ],
+        [
+          117.177,
+          100.0,
+          122.177,
+          105.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.667,
+      "family": "boundary",
+      "id": "boundary-w5-k4",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 5,
+      "xfrac": 0.51
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          115.71,
+          100.0,
+          120.71,
+          105.0
+        ],
+        [
+          117.362,
+          100.0,
+          122.362,
+          105.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.652,
+      "family": "boundary",
+      "id": "boundary-w5-k5",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 5,
+      "xfrac": 0.71
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          115.83,
+          100.0,
+          120.83,
+          105.0
+        ],
+        [
+          117.497,
+          100.0,
+          122.497,
+          105.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.667,
+      "family": "boundary",
+      "id": "boundary-w5-k6",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 5,
+      "xfrac": 0.83
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          115.97,
+          100.0,
+          120.97,
+          105.0
+        ],
+        [
+          117.667,
+          100.0,
+          122.667,
+          105.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.697,
+      "family": "boundary",
+      "id": "boundary-w5-k7",
+      "iou_threshold": 0.5,
+      "kind": "boundary",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 5,
+      "xfrac": 0.97
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          156.03,
+          120.0,
+          158.03,
+          122.0
+        ],
+        [
+          156.23,
+          120.0,
+          158.23,
+          122.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.2,
+      "family": "control",
+      "id": "control-w2-overlap-0",
+      "iou_threshold": 0.5,
+      "kind": "overlap",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 2,
+      "xfrac": 0.03
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          156.23,
+          120.0,
+          158.23,
+          122.0
+        ],
+        [
+          156.43,
+          120.0,
+          158.43,
+          122.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.2,
+      "family": "control",
+      "id": "control-w2-overlap-1",
+      "iou_threshold": 0.5,
+      "kind": "overlap",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 2,
+      "xfrac": 0.23
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          156.51,
+          120.0,
+          158.51,
+          122.0
+        ],
+        [
+          156.71,
+          120.0,
+          158.71,
+          122.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.2,
+      "family": "control",
+      "id": "control-w2-overlap-2",
+      "iou_threshold": 0.5,
+      "kind": "overlap",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 2,
+      "xfrac": 0.51
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          156.83,
+          120.0,
+          158.83,
+          122.0
+        ],
+        [
+          157.03,
+          120.0,
+          159.03,
+          122.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.2,
+      "family": "control",
+      "id": "control-w2-overlap-3",
+      "iou_threshold": 0.5,
+      "kind": "overlap",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 2,
+      "xfrac": 0.83
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          156.03,
+          120.0,
+          158.03,
+          122.0
+        ],
+        [
+          157.53,
+          120.0,
+          159.53,
+          122.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.5,
+      "family": "control",
+      "id": "control-w2-separated-0",
+      "iou_threshold": 0.5,
+      "kind": "separated",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 2,
+      "xfrac": 0.03
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          156.23,
+          120.0,
+          158.23,
+          122.0
+        ],
+        [
+          157.73,
+          120.0,
+          159.73,
+          122.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.5,
+      "family": "control",
+      "id": "control-w2-separated-1",
+      "iou_threshold": 0.5,
+      "kind": "separated",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 2,
+      "xfrac": 0.23
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          156.51,
+          120.0,
+          158.51,
+          122.0
+        ],
+        [
+          158.01,
+          120.0,
+          160.01,
+          122.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.5,
+      "family": "control",
+      "id": "control-w2-separated-2",
+      "iou_threshold": 0.5,
+      "kind": "separated",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 2,
+      "xfrac": 0.51
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          156.83,
+          120.0,
+          158.83,
+          122.0
+        ],
+        [
+          158.33,
+          120.0,
+          160.33,
+          122.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 1.5,
+      "family": "control",
+      "id": "control-w2-separated-3",
+      "iou_threshold": 0.5,
+      "kind": "separated",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 2,
+      "xfrac": 0.83
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          159.03,
+          120.0,
+          162.03,
+          123.0
+        ],
+        [
+          159.33,
+          120.0,
+          162.33,
+          123.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.3,
+      "family": "control",
+      "id": "control-w3-overlap-0",
+      "iou_threshold": 0.5,
+      "kind": "overlap",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 3,
+      "xfrac": 0.03
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          159.23,
+          120.0,
+          162.23,
+          123.0
+        ],
+        [
+          159.53,
+          120.0,
+          162.53,
+          123.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.3,
+      "family": "control",
+      "id": "control-w3-overlap-1",
+      "iou_threshold": 0.5,
+      "kind": "overlap",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 3,
+      "xfrac": 0.23
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          159.51,
+          120.0,
+          162.51,
+          123.0
+        ],
+        [
+          159.81,
+          120.0,
+          162.81,
+          123.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.3,
+      "family": "control",
+      "id": "control-w3-overlap-2",
+      "iou_threshold": 0.5,
+      "kind": "overlap",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 3,
+      "xfrac": 0.51
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          159.83,
+          120.0,
+          162.83,
+          123.0
+        ],
+        [
+          160.13,
+          120.0,
+          163.13,
+          123.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.3,
+      "family": "control",
+      "id": "control-w3-overlap-3",
+      "iou_threshold": 0.5,
+      "kind": "overlap",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 3,
+      "xfrac": 0.83
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          159.03,
+          120.0,
+          162.03,
+          123.0
+        ],
+        [
+          161.28,
+          120.0,
+          164.28,
+          123.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 2.25,
+      "family": "control",
+      "id": "control-w3-separated-0",
+      "iou_threshold": 0.5,
+      "kind": "separated",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 3,
+      "xfrac": 0.03
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          159.23,
+          120.0,
+          162.23,
+          123.0
+        ],
+        [
+          161.48,
+          120.0,
+          164.48,
+          123.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 2.25,
+      "family": "control",
+      "id": "control-w3-separated-1",
+      "iou_threshold": 0.5,
+      "kind": "separated",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 3,
+      "xfrac": 0.23
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          159.51,
+          120.0,
+          162.51,
+          123.0
+        ],
+        [
+          161.76,
+          120.0,
+          164.76,
+          123.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 2.25,
+      "family": "control",
+      "id": "control-w3-separated-2",
+      "iou_threshold": 0.5,
+      "kind": "separated",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 3,
+      "xfrac": 0.51
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          159.83,
+          120.0,
+          162.83,
+          123.0
+        ],
+        [
+          162.08,
+          120.0,
+          165.08,
+          123.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 2.25,
+      "family": "control",
+      "id": "control-w3-separated-3",
+      "iou_threshold": 0.5,
+      "kind": "separated",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 3,
+      "xfrac": 0.83
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          162.03,
+          120.0,
+          166.03,
+          124.0
+        ],
+        [
+          162.43,
+          120.0,
+          166.43,
+          124.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.4,
+      "family": "control",
+      "id": "control-w4-overlap-0",
+      "iou_threshold": 0.5,
+      "kind": "overlap",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 4,
+      "xfrac": 0.03
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          162.23,
+          120.0,
+          166.23,
+          124.0
+        ],
+        [
+          162.63,
+          120.0,
+          166.63,
+          124.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.4,
+      "family": "control",
+      "id": "control-w4-overlap-1",
+      "iou_threshold": 0.5,
+      "kind": "overlap",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 4,
+      "xfrac": 0.23
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          162.51,
+          120.0,
+          166.51,
+          124.0
+        ],
+        [
+          162.91,
+          120.0,
+          166.91,
+          124.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.4,
+      "family": "control",
+      "id": "control-w4-overlap-2",
+      "iou_threshold": 0.5,
+      "kind": "overlap",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 4,
+      "xfrac": 0.51
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          162.83,
+          120.0,
+          166.83,
+          124.0
+        ],
+        [
+          163.23,
+          120.0,
+          167.23,
+          124.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.4,
+      "family": "control",
+      "id": "control-w4-overlap-3",
+      "iou_threshold": 0.5,
+      "kind": "overlap",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 4,
+      "xfrac": 0.83
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          162.03,
+          120.0,
+          166.03,
+          124.0
+        ],
+        [
+          165.03,
+          120.0,
+          169.03,
+          124.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 3.0,
+      "family": "control",
+      "id": "control-w4-separated-0",
+      "iou_threshold": 0.5,
+      "kind": "separated",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 4,
+      "xfrac": 0.03
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          162.23,
+          120.0,
+          166.23,
+          124.0
+        ],
+        [
+          165.23,
+          120.0,
+          169.23,
+          124.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 3.0,
+      "family": "control",
+      "id": "control-w4-separated-1",
+      "iou_threshold": 0.5,
+      "kind": "separated",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 4,
+      "xfrac": 0.23
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          162.51,
+          120.0,
+          166.51,
+          124.0
+        ],
+        [
+          165.51,
+          120.0,
+          169.51,
+          124.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 3.0,
+      "family": "control",
+      "id": "control-w4-separated-2",
+      "iou_threshold": 0.5,
+      "kind": "separated",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 4,
+      "xfrac": 0.51
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          162.83,
+          120.0,
+          166.83,
+          124.0
+        ],
+        [
+          165.83,
+          120.0,
+          169.83,
+          124.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 3.0,
+      "family": "control",
+      "id": "control-w4-separated-3",
+      "iou_threshold": 0.5,
+      "kind": "separated",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 4,
+      "xfrac": 0.83
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          165.03,
+          120.0,
+          170.03,
+          125.0
+        ],
+        [
+          165.53,
+          120.0,
+          170.53,
+          125.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.5,
+      "family": "control",
+      "id": "control-w5-overlap-0",
+      "iou_threshold": 0.5,
+      "kind": "overlap",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 5,
+      "xfrac": 0.03
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          165.23,
+          120.0,
+          170.23,
+          125.0
+        ],
+        [
+          165.73,
+          120.0,
+          170.73,
+          125.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.5,
+      "family": "control",
+      "id": "control-w5-overlap-1",
+      "iou_threshold": 0.5,
+      "kind": "overlap",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 5,
+      "xfrac": 0.23
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          165.51,
+          120.0,
+          170.51,
+          125.0
+        ],
+        [
+          166.01,
+          120.0,
+          171.01,
+          125.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.5,
+      "family": "control",
+      "id": "control-w5-overlap-2",
+      "iou_threshold": 0.5,
+      "kind": "overlap",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 5,
+      "xfrac": 0.51
+    },
+    {
+      "batched_keep": [
+        0,
+        2
+      ],
+      "boxes": [
+        [
+          165.83,
+          120.0,
+          170.83,
+          125.0
+        ],
+        [
+          166.33,
+          120.0,
+          171.33,
+          125.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 0.5,
+      "family": "control",
+      "id": "control-w5-overlap-3",
+      "iou_threshold": 0.5,
+      "kind": "overlap",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 5,
+      "xfrac": 0.83
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          165.03,
+          120.0,
+          170.03,
+          125.0
+        ],
+        [
+          168.78,
+          120.0,
+          173.78,
+          125.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 3.75,
+      "family": "control",
+      "id": "control-w5-separated-0",
+      "iou_threshold": 0.5,
+      "kind": "separated",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 5,
+      "xfrac": 0.03
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          165.23,
+          120.0,
+          170.23,
+          125.0
+        ],
+        [
+          168.98,
+          120.0,
+          173.98,
+          125.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 3.75,
+      "family": "control",
+      "id": "control-w5-separated-1",
+      "iou_threshold": 0.5,
+      "kind": "separated",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 5,
+      "xfrac": 0.23
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          165.51,
+          120.0,
+          170.51,
+          125.0
+        ],
+        [
+          169.26,
+          120.0,
+          174.26,
+          125.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 3.75,
+      "family": "control",
+      "id": "control-w5-separated-2",
+      "iou_threshold": 0.5,
+      "kind": "separated",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 5,
+      "xfrac": 0.51
+    },
+    {
+      "batched_keep": [
+        0,
+        1,
+        2
+      ],
+      "boxes": [
+        [
+          165.83,
+          120.0,
+          170.83,
+          125.0
+        ],
+        [
+          169.58,
+          120.0,
+          174.58,
+          125.0
+        ],
+        [
+          8184.0,
+          0.0,
+          8192.0,
+          8.0
+        ]
+      ],
+      "displacement": 3.75,
+      "family": "control",
+      "id": "control-w5-separated-3",
+      "iou_threshold": 0.5,
+      "kind": "separated",
+      "labels": [
+        79,
+        79,
+        1
+      ],
+      "max_coordinate": 8192.0,
+      "oracle_keep": [
+        0,
+        1,
+        2
+      ],
+      "per_class_keep": [
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9,
+        0.8,
+        0.05
+      ],
+      "target_class": 79,
+      "validation_issues": [],
+      "width": 5,
+      "xfrac": 0.83
+    }
+  ],
+  "runtime": {
+    "batched_nms_cpu_numel_switch": 4000,
+    "device": "cpu",
+    "numpy": "2.2.6",
+    "python": "3.12.13",
+    "torch": "2.7.1+cpu",
+    "torchvision": "0.22.1+cpu"
+  },
+  "schema": "nmscliff.fixtures-evidence/v1",
+  "summary": {
+    "boundary_disagreements": 13,
+    "boundary_total": 32,
+    "control_disagreements": 0,
+    "control_total": 32,
+    "degenerate_box_fixtures": 0,
+    "invalid_coordinate_fixtures": 0,
+    "invalid_fixtures": 0,
+    "invalid_label_fixtures": 0,
+    "invalid_score_fixtures": 0,
+    "oracle_record_mismatches": 0,
+    "repair_mismatches": 0,
+    "score_tie_fixtures": 0
+  }
+}

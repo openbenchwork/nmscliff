@@ -1,0 +1,70 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    name: offline tests + lint + build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.32"
+          enable-cache: true
+      - name: Sync locked CPU environment
+        run: uv sync --locked --extra dev
+      - name: Lint
+        run: uv run ruff check .
+      - name: Offline tests
+        run: uv run pytest -q -m "not live"
+      - name: Build wheel and sdist
+        run: uv build
+
+  live:
+    name: live real-TorchVision tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.32"
+          enable-cache: true
+      - name: Sync locked CPU environment
+        run: uv sync --locked --extra dev
+      - name: Verify fixture suite matches deterministic generator
+        run: uv run python experiments/generate_fixtures.py --check
+      - name: Live tests (real batched_nms / nms / CLI)
+        run: uv run pytest -q -m live
+      - name: Pre-registered gate command
+        run: uv run python -m nmscliff gate --suite fixtures/nms.json > /dev/null
+
+  gate:
+    name: gate freshness + deterministic regeneration
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.32"
+          enable-cache: true
+      - name: Sync locked CPU environment
+        run: uv sync --locked --extra dev
+      - name: Gate freshness check
+        run: uv run python experiments/check_gate.py --check
+      - name: Regenerate all evidence from real pinned runs and re-evaluate gate
+        run: make gate
+      - name: Verify reports and fixtures are reproducible byte-for-byte
+        run: git diff --exit-code -- reports/ fixtures/
+      - name: Verify gate freshness again
+        run: uv run python experiments/check_gate.py --check

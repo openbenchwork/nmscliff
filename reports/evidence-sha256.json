@@ -1,0 +1,9 @@
+{
+  "files": {
+    "dispatch_cliff.json": "83e95449e5fa01973ef1709f7eb771452050cfe621b88901171dcc5cf8d64a10",
+    "findings.md": "26588630e239f42fcd8e4b893107c528a6b4845412a381649523d5583376f238",
+    "fixtures.json": "24bea2eeec5ee52f2af91119c23faadc902772940cd36f5528dfef11ed1c975e",
+    "random_repair.json": "15920098451a7267d1cb0114a308257c0212514fdc57d35a4e6b45dc9dc28dbd"
+  },
+  "schema": "nmscliff.evidence-sha256/v1"
+}

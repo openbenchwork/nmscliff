@@ -1,0 +1,148 @@
+{
+  "all_success_passed": true,
+  "criteria": [
+    {
+      "description": "Execute all 32 near-boundary fixtures and 32 comfortably separated controls. Find at least eight genuine disagreements between batched and per-class NMS on the boundary fixtures.",
+      "id": "S1",
+      "observed": {
+        "boundary": {
+          "batched_keep_extra": 7,
+          "batched_oracle_mismatches": 13,
+          "batched_suppressed_extra": 6,
+          "disagreements": 13,
+          "total": 32
+        },
+        "controls": {
+          "total": 32
+        }
+      },
+      "passed": true,
+      "threshold": "boundary.total == 32, boundary.disagreements >= 8, controls.total == 32"
+    },
+    {
+      "description": "Demonstrate at least four cases where moving from 1,000 to 1,001 boxes changes an original detection's survival solely through an added unrelated box.",
+      "id": "S2",
+      "observed": {
+        "dispatch_cliff": {
+          "augmented_counts": [
+            1001
+          ],
+          "base_counts": [
+            1000
+          ],
+          "checked": 6,
+          "disappeared": 6,
+          "failures": [],
+          "witnesses": 6
+        }
+      },
+      "passed": true,
+      "threshold": "dispatch_cliff.witnesses >= 4"
+    },
+    {
+      "description": "Produce zero false alarms on controls and zero fixtures with score ties, invalid coordinates or degenerate boxes.",
+      "id": "S3",
+      "observed": {
+        "controls": {
+          "false_positive_rate": 0.0,
+          "false_positives": 0,
+          "total": 32
+        },
+        "fixtures": {
+          "degenerate_boxes": 0,
+          "invalid_coordinates": 0,
+          "invalid_fixtures": 0,
+          "invalid_labels": 0,
+          "invalid_scores": 0,
+          "score_ties": 0,
+          "total": 64
+        }
+      },
+      "passed": true,
+      "threshold": "controls.false_positives == 0, invalid_fixtures == 0"
+    },
+    {
+      "description": "Verify the per-class repair against the independent oracle on all 64 fixtures and 200 seeded random prediction sets.",
+      "id": "S4",
+      "observed": {
+        "repair": {
+          "batched_vs_oracle_fixture_mismatches": 13,
+          "batched_vs_oracle_random_mismatches": 0,
+          "checked": 264,
+          "fixture_mismatches": 0,
+          "fixtures_checked": 64,
+          "keep_set_mismatches": 0,
+          "oracle_record_mismatches": 0,
+          "random_mismatches": 0,
+          "random_sets_checked": 200
+        }
+      },
+      "passed": true,
+      "threshold": "repair.checked == 264, repair.keep_set_mismatches == 0"
+    }
+  ],
+  "evidence_sha256": {
+    "dispatch_cliff.json": "83e95449e5fa01973ef1709f7eb771452050cfe621b88901171dcc5cf8d64a10",
+    "findings.md": "26588630e239f42fcd8e4b893107c528a6b4845412a381649523d5583376f238",
+    "fixtures.json": "24bea2eeec5ee52f2af91119c23faadc902772940cd36f5528dfef11ed1c975e",
+    "random_repair.json": "15920098451a7267d1cb0114a308257c0212514fdc57d35a4e6b45dc9dc28dbd"
+  },
+  "flags": {
+    "boundary_disagreements_ge_8": true,
+    "cliff_witnesses_ge_4": true,
+    "controls_zero_false_positives": true,
+    "evidence_integrity_ok": true,
+    "fixtures_valid": true,
+    "gate_passed": true,
+    "repair_checked_264": true,
+    "repair_zero_mismatches": true
+  },
+  "gate_passed": true,
+  "gate_source": "GATE.md (pre-registered, copied from proposals/batch-15-selected.md section 1 nmscliff)",
+  "kill_criteria": [
+    {
+      "description": "boundary.disagreements < 8 or dispatch_cliff.witnesses < 4",
+      "id": "K1",
+      "observed": {
+        "boundary_disagreements": 13,
+        "dispatch_cliff_witnesses": 6
+      },
+      "triggered": false
+    },
+    {
+      "description": "Any witness depends on invalid coordinates, tied scores or a changed original box",
+      "id": "K2",
+      "observed": {
+        "changed_original_box_witnesses": 0,
+        "invalid_coordinate_witnesses": 0,
+        "score_tie_witnesses": 0,
+        "unrelated_violation_witnesses": 0,
+        "witness_issues": []
+      },
+      "triggered": false
+    },
+    {
+      "description": "Any remaining repaired keep-set disagreement",
+      "id": "K3",
+      "observed": {
+        "fixture_mismatches": 0,
+        "random_mismatches": 0,
+        "repair_keep_set_mismatches": 0
+      },
+      "triggered": false
+    },
+    {
+      "description": "Checked-in evidence is missing, malformed, hash-mismatched, or summary-inconsistent; gate fails closed",
+      "id": "K4",
+      "observed": {
+        "integrity": {
+          "issues": [],
+          "ok": true
+        }
+      },
+      "triggered": false
+    }
+  ],
+  "kill_triggered": false,
+  "schema": "nmscliff.gate/v1"
+}
